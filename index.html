@@ -72,6 +72,7 @@ dl.facts dd{margin:0}
 .map{border:0;width:100%;height:100%;min-height:300px;border-radius:14px;filter:grayscale(.4) contrast(1.05)}
 /* reservation */
 #reserve{background:var(--plaster);color:var(--ink)}
+#reserve .eyebrow{color:#8f6a3f}
 #reserve .wrap{max-width:660px}
 .rs{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:16px}
 .rs h3{font-size:18px;margin:0 0 12px;display:flex;align-items:center;gap:10px;font-family:"Shippori Mincho",serif}
@@ -216,7 +217,7 @@ footer .script{font-size:44px;display:block;line-height:1}
         <label class="chk"><input type="checkbox" id="agree"><span>「お店からのお知らせ」を読み、内容を理解して同意する</span></label></div>
 
       <div class="rs"><h3><i>2</i>人数・日時</h3>
-        <div class="g2"><label class="f req">大人<select id="adults"></select></label><label class="f">お子様<select id="children"></select></label></div>
+        <div class="g2"><label class="f"><span class="req">大人</span><select id="adults"></select></label><label class="f">お子様<select id="children"></select></label></div>
         <div class="mhead"><button type="button" class="nav" id="mprev" aria-label="前の月">‹</button><b id="mtitle"></b><button type="button" class="nav" id="mnext" aria-label="次の月">›</button></div>
         <div class="cal" id="cal"></div>
         <div class="legend">○ 空席あり　△ 残りわずか　× 満席・受付終了　休 定休日</div>
@@ -238,10 +239,10 @@ footer .script{font-size:44px;display:block;line-height:1}
         <label class="f">その他ご要望<textarea id="request"></textarea></label></div>
 
       <div class="rs"><h3><i>5</i>予約者情報</h3>
-        <div class="g2"><label class="f req">姓<input id="sei" autocomplete="family-name"></label><label class="f req">名<input id="mei" autocomplete="given-name"></label></div>
-        <div class="g2"><label class="f req">せい<input id="seiKana"></label><label class="f req">めい<input id="meiKana"></label></div>
-        <label class="f req">電話番号<input id="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="09012345678"></label>
-        <label class="f req">メールアドレス<input id="email" type="email" autocomplete="email"></label>
+        <div class="g2"><label class="f"><span class="req">姓</span><input id="sei" autocomplete="family-name"></label><label class="f"><span class="req">名</span><input id="mei" autocomplete="given-name"></label></div>
+        <div class="g2"><label class="f"><span class="req">せい</span><input id="seiKana"></label><label class="f"><span class="req">めい</span><input id="meiKana"></label></div>
+        <label class="f"><span class="req">電話番号</span><input id="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="09012345678"></label>
+        <label class="f"><span class="req">メールアドレス</span><input id="email" type="email" autocomplete="email"></label>
         <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" aria-hidden="true">
         <label class="chk"><input type="checkbox" id="optin"><span>お店からのお知らせメールを受け取る</span></label></div>
       <div class="err" id="err"></div>
